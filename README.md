@@ -143,17 +143,4 @@ While this prototype demonstrates the business logic and cryptographic guarantee
 * **Off-Chain Backend API:** Replace browser `localStorage` with a **FastAPI** REST service backed by PostgreSQL/MongoDB and institutional OAuth2/JWT authentication.
 ```
 
-```
-markdown:Project Requirements:requirements.txt
-# BloodTrust — Phase 02 Frontend Simulation Prototype
-# -------------------------------------------------------------------------
-# This project is built with 100% vanilla HTML5, CSS3, and client-side
-# JavaScript (ES5/ES6). No third-party Python packages, Node.js modules,
-# or external backend libraries are required to run the application.
-#
-# Runtime Environment:
-# - Any modern web browser (Chrome, Edge, Firefox, Safari, Brave)
-# - Optional: Python 3.x standard library (http.server) for local hosting:
-#     python -m http.server 8000
-```
-I have updated `README.md` with dedicated screenshot sections mapped to your app's views and built-in `?demo=12.x` capture modes, and generated `requirements.txt` documenting that zero external dependencies are needed.
+

@@ -119,9 +119,10 @@ Then visit `http://localhost:8000` in your browser.
 ![RBAC Security Drill Blocked](blood-donation-prototype/screenshots/fig-12-4-rbac-security-drill.png)
 
 ### Figure 12.5 — Verified Donor Search & No-Match Empty State
-  * **12.5a (Verified Match):
-  * **12.5b (No-Match Empty State):
+   **12.5a (Verified Match):
 ![Verified Donor Search Results](blood-donation-prototype/screenshots/fig-12-5a-verified-search.png)
+   **12.5b (No-Match Empty State):
+
 ![No-Match Search Empty State](blood-donation-prototype/screenshots/fig-12-5b-empty-search.png)
 
 ### Figure 12.6 — Confirmed Donation Recording Receipt

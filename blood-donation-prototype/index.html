@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Academic simulation prototype for the Emergency Blood Donation Verification System using a permissioned blockchain design.">
+  <title>BloodTrust — Emergency Blood Donation Verification</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="sim-banner">
+    <span class="sim-dot"></span>
+    Academic simulation · synthetic data only · no live blockchain, hospital integration, or real donor information
+  </div>
+
+  <div class="app">
+    <aside class="sidebar">
+      <a class="brand" href="#" data-action="set-tab" data-tab="overview">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2.7S5.5 9.9 5.5 14.4a6.5 6.5 0 0 0 13 0C18.5 9.9 12 2.7 12 2.7Z"/>
+            <path d="M9.2 14.6a2.9 2.9 0 0 0 2.8 2.8"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>BloodTrust</strong>
+          <small>Verified donor network</small>
+        </span>
+      </a>
+
+      <nav class="nav" id="nav-list" aria-label="Primary"></nav>
+
+      <div class="sidebar-foot">
+        <div class="network-mini">
+          <div class="network-mini-head">
+            <span class="live-dot"></span>
+            Permissioned consortium
+          </div>
+          <p>4 approved nodes · conceptual BFT-style validation</p>
+          <div class="node-dots" aria-hidden="true">
+            <span><i></i>Node A</span>
+            <span><i></i>Node B</span>
+            <span><i></i>Node C</span>
+            <span><i></i>Node D</span>
+          </div>
+        </div>
+        <p class="version">Phase 02 · Prototype v1.0</p>
+      </div>
+    </aside>
+
+    <div class="main">
+      <header class="topbar">
+        <div class="session">
+          <span class="session-label">Simulated session</span>
+          <div class="role-switch" id="role-switch" role="group" aria-label="Switch role"></div>
+        </div>
+        <div class="topbar-right" id="topbar-right"></div>
+      </header>
+
+      <main id="view" class="view" tabindex="-1"></main>
+
+      <footer class="site-foot">
+        <span>BloodTrust · Emergency Blood Donation Verification (academic prototype)</span>
+        <span>Design &amp; simulation only — not a deployed clinical system.</span>
+      </footer>
+    </div>
+  </div>
+
+  <div id="modal-root"></div>
+  <div id="toast-root" aria-live="polite"></div>
+
+  <script src="js/sha256.js"></script>
+  <script src="js/engine.js"></script>
+  <script src="js/app-core.js"></script>
+  <script src="js/app-views.js"></script>
+  <script src="js/app-actions.js"></script>
+</body>
+</html>

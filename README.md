@@ -99,59 +99,40 @@ Then visit `http://localhost:8000` in your browser.
 
 ---
 
-## 7. Screenshots & Visual Walkthrough (Where to Add Each Screenshot)
+## 7. Screenshots & Visual Walkthrough
 
-Save your captured screenshots inside the `screenshots/` directory using the filenames below so they render automatically in this README and align with your Phase 02/03 report figures.
-
-> **Pro Tip:** `js/app-actions.js` includes built-in deterministic capture modes (`?demo=12.1` through `?demo=12.6`) when running on a local server (e.g., `http://localhost:8000/index.html?demo=12.1`) to automatically set up clean states for Figures 12.1–12.6!
 
 ### Figure 12.1 — Overview Dashboard & Synthetic Donor Register
-* **How to capture:** Open `Overview` (or visit `index.html?demo=12.1`) showing the live KPIs, 4-node consortium status, and the seeded synthetic donor table (`DNR-1001` to `DNR-1004`).
-* **Save as:** `screenshots/fig-12-1-overview-registry.png`
+
 ![Overview and Synthetic Donor Register](screenshots/fig-12-1-overview-registry.png)
 
 ### Figure 12.2 — Donor Registration & Pending Verification Receipt
-* **How to capture:** Switch to the **Donor** role, go to **Donor Portal**, submit a new registration (or visit `index.html?demo=12.2`), and capture the green registration receipt showing `PENDING` status and the anchored `DONOR_REGISTERED` block hash.
-* **Save as:** `screenshots/fig-12-2-donor-registration.png`
+
 ![Donor Registration Receipt](screenshots/fig-12-2-donor-registration.png)
 
 ### Figure 12.3 — Hospital Verification & On-Chain Receipt
-* **How to capture:** Switch to the **Hospital** role (`HOSP-A`), open **Hospital Console**, click **Approve** on a pending donor (or visit `index.html?demo=12.3`), and capture the **Verification anchored** modal displaying the `DONOR_VERIFIED` payload and transaction ID.
-* **Save as:** `screenshots/fig-12-3-hospital-verification.png`
+
 ![Hospital Verification Receipt](screenshots/fig-12-3-hospital-verification.png)
 
 ### Figure 12.4 — RBAC Security Drill (Donor Self-Verification Blocked)
-* **How to capture:** In **Hospital Console**, click **Attempt verification as a donor** under the *Security drill* card (or visit `index.html?demo=12.4`) to capture the modal proving unauthorized self-verification is rejected without altering the ledger.
-* **Save as:** `screenshots/fig-12-4-rbac-security-drill.png`
+
 ![RBAC Security Drill Blocked](screenshots/fig-12-4-rbac-security-drill.png)
 
 ### Figure 12.5 — Verified Donor Search & No-Match Empty State
-* **How to capture:** Switch to **Patient / Family** and open **Find Donors**:
-  * **12.5a (Verified Match):** Search for `A+` in `Lahore` (or visit `index.html?demo=12.5`) showing only verified, discoverable donors (`DNR-1001`) with masked contact info and on-chain proof.
-  * **12.5b (No-Match Empty State):** Search for `AB-` in `Lahore` (or visit `index.html?demo=12.5b`) showing that pending/rejected donors are never leaked as fallback results.
-* **Save as:** `screenshots/fig-12-5a-verified-search.png` and `screenshots/fig-12-5b-empty-search.png`
+  * **12.5a (Verified Match):
+  * **12.5b (No-Match Empty State):
 ![Verified Donor Search Results](screenshots/fig-12-5a-verified-search.png)
 ![No-Match Search Empty State](screenshots/fig-12-5b-empty-search.png)
 
 ### Figure 12.6 — Confirmed Donation Recording Receipt
-* **How to capture:** In **Hospital Console**, click **Record donation** next to a verified donor and submit (or visit `index.html?demo=12.6`) to capture the `DONATION_RECORDED` (`DON-5001`) transaction receipt.
-* **Save as:** `screenshots/fig-12-6-donation-recorded.png`
+
 ![Donation Recorded Receipt](screenshots/fig-12-6-donation-recorded.png)
 
 ### Figure 12.7 — Ledger Explorer & Privacy Audit
-* **How to capture:** Open **Ledger Explorer**, expand any block (e.g., `#4` or `#5`) to reveal the anchored JSON payload, `blockHash`, `prevHash`, and validator nodes alongside the green **Privacy audit: Clean** card.
-* **Save as:** `screenshots/fig-12-7-ledger-explorer.png`
+
+
 ![Ledger Explorer and Privacy Audit](screenshots/fig-12-7-ledger-explorer.png)
 
-### Figure 12.8 — Off-Chain Tamper Detection (Hash Mismatch)
-* **How to capture:** Open **Integrity Check**, click **Tamper with DNR-1001**, and capture the red banner and **Mismatch** badge comparing the altered off-chain computed hash against the immutable on-chain anchor.
-* **Save as:** `screenshots/fig-12-8-tamper-detection.png`
-![Off-Chain Tamper Detection](screenshots/fig-12-8-tamper-detection.png)
-
-### Figure 12.9 — Automated Phase 02 Test Suite (`TC-01` to `TC-12`)
-* **How to capture:** Open **Test Suite**, click **Run all 12 tests**, and capture the `12/12` pass summary and individual test case results.
-* **Save as:** `screenshots/fig-12-9-test-suite.png`
-![Phase 02 Automated Test Suite Results](screenshots/fig-12-9-test-suite.png)
 
 ---
 

@@ -104,34 +104,34 @@ Then visit `http://localhost:8000` in your browser.
 
 ### Figure 12.1 — Overview Dashboard & Synthetic Donor Register
 
-![Overview and Synthetic Donor Register](screenshots/fig-12-1-overview-registry.png)
+![Overview and Synthetic Donor Register](blood-donation-prototype/screenshots/fig-12-1-overview-registry.png)
 
 ### Figure 12.2 — Donor Registration & Pending Verification Receipt
 
-![Donor Registration Receipt](screenshots/fig-12-2-donor-registration.png)
+![Donor Registration Receipt](blood-donation-prototype/screenshots/fig-12-2-donor-registration.png)
 
 ### Figure 12.3 — Hospital Verification & On-Chain Receipt
 
-![Hospital Verification Receipt](screenshots/fig-12-3-hospital-verification.png)
+![Hospital Verification Receipt](blood-donation-prototype/screenshots/fig-12-3-hospital-verification.png)
 
 ### Figure 12.4 — RBAC Security Drill (Donor Self-Verification Blocked)
 
-![RBAC Security Drill Blocked](screenshots/fig-12-4-rbac-security-drill.png)
+![RBAC Security Drill Blocked](blood-donation-prototype/screenshots/fig-12-4-rbac-security-drill.png)
 
 ### Figure 12.5 — Verified Donor Search & No-Match Empty State
   * **12.5a (Verified Match):
   * **12.5b (No-Match Empty State):
-![Verified Donor Search Results](screenshots/fig-12-5a-verified-search.png)
-![No-Match Search Empty State](screenshots/fig-12-5b-empty-search.png)
+![Verified Donor Search Results](blood-donation-prototype/screenshots/fig-12-5a-verified-search.png)
+![No-Match Search Empty State](blood-donation-prototype/screenshots/fig-12-5b-empty-search.png)
 
 ### Figure 12.6 — Confirmed Donation Recording Receipt
 
-![Donation Recorded Receipt](screenshots/fig-12-6-donation-recorded.png)
+![Donation Recorded Receipt](blood-donation-prototype/screenshots/fig-12-6-donation-recorded.png)
 
 ### Figure 12.7 — Ledger Explorer & Privacy Audit
 
 
-![Ledger Explorer and Privacy Audit](screenshots/fig-12-7-ledger-explorer.png)
+![Ledger Explorer and Privacy Audit](blood-donation-prototype/screenshots/fig-12-7-ledger-explorer.png)
 
 
 ---
